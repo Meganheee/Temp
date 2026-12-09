@@ -8,6 +8,7 @@ final class PlanStore: ObservableObject {
     @Published var stage2Weeks: [Stage2WeekLog] = []
     @Published var gate: GateReview = .empty
     @Published var offerAchieved: Bool = false
+    @Published var completedResourceIDs: Set<String> = []
 
     private let fileName = "leap_path_store.json"
 
@@ -17,6 +18,7 @@ final class PlanStore: ObservableObject {
         var stage2Weeks: [Stage2WeekLog]
         var gate: GateReview
         var offerAchieved: Bool
+        var completedResourceIDs: [String]?
     }
 
     init() {
@@ -129,6 +131,19 @@ final class PlanStore: ObservableObject {
         }
     }
 
+    func isResourceDone(_ id: String) -> Bool {
+        completedResourceIDs.contains(id)
+    }
+
+    func toggleResource(_ id: String) {
+        if completedResourceIDs.contains(id) {
+            completedResourceIDs.remove(id)
+        } else {
+            completedResourceIDs.insert(id)
+        }
+        save()
+    }
+
     // MARK: - Persistence
 
     private var fileURL: URL {
@@ -145,6 +160,7 @@ final class PlanStore: ObservableObject {
         stage2Weeks = snap.stage2Weeks
         gate = snap.gate
         offerAchieved = snap.offerAchieved
+        completedResourceIDs = Set(snap.completedResourceIDs ?? [])
     }
 
     func save() {
@@ -153,7 +169,8 @@ final class PlanStore: ObservableObject {
             checkIns: checkIns,
             stage2Weeks: stage2Weeks,
             gate: gate,
-            offerAchieved: offerAchieved
+            offerAchieved: offerAchieved,
+            completedResourceIDs: Array(completedResourceIDs).sorted()
         )
         if let data = try? JSONEncoder().encode(snap) {
             try? data.write(to: fileURL, options: [.atomic])
@@ -166,6 +183,7 @@ final class PlanStore: ObservableObject {
         stage2Weeks = SeedData.defaultStage2Weeks()
         gate = .empty
         offerAchieved = false
+        completedResourceIDs = []
         save()
     }
 }
