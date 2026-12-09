@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #07161a;
+  --ink-2: #0d242b;
+  --panel: rgba(14, 42, 48, 0.72);
+  --line: rgba(148, 210, 189, 0.18);
+  --jade: #3ecf9f;
+  --jade-deep: #1f9a73;
+  --sand: #e7f2ec;
+  --muted: #9db6ae;
+  --warn: #e8b86d;
+  --danger: #ef7d7d;
+  --glow: rgba(62, 207, 159, 0.22);
+  --background: var(--ink);
+  --foreground: var(--sand);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--sand);
+  background:
+    radial-gradient(1200px 600px at 12% -10%, rgba(62, 207, 159, 0.16), transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, rgba(56, 120, 140, 0.28), transparent 50%),
+    linear-gradient(165deg, #061217 0%, #0a1c22 42%, #102a30 100%);
+  background-attachment: fixed;
+  font-family: var(--font-body), "Noto Sans SC", sans-serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image:
+    linear-gradient(rgba(231, 242, 236, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(231, 242, 236, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.brand-mark {
+  letter-spacing: 0.08em;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+}
+
+.check-pop {
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.check-pop:active {
+  transform: scale(0.96);
+}
+
+.fade-up {
+  animation: fade-up 480ms ease both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-jade {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 var(--glow);
+  }
+  50% {
+    box-shadow: 0 0 0 10px transparent;
+  }
+}
+
+.habit-done {
+  animation: pulse-jade 520ms ease;
+}
