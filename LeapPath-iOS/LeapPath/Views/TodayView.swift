@@ -82,6 +82,9 @@ struct TodayView: View {
             Text("习惯清单")
                 .font(.headline)
                 .foregroundStyle(AppTheme.sand)
+            Text("说唱／短写／AML 链接在「参考」页，点开跳转，看完勾选。")
+                .font(.caption)
+                .foregroundStyle(AppTheme.muted)
             ForEach(store.habits) { habit in
                 HabitRow(habit: habit)
             }

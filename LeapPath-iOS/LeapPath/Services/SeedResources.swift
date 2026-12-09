@@ -27,7 +27,7 @@ enum SeedResources {
             category: .rap,
             title: "Eminem – Till I Collapse（歌词）",
             detail: "语速更快；只练副歌+挑8句跟唱即可。",
-            urlString: "https://www.youtube.com/watch?v=ytQ5CYE1VZw",
+            urlString: "https://www.youtube.com/watch?v=SVO2AxK9GlE",
             minutesHint: "10–15分"
         ),
         LearningResource(
@@ -35,7 +35,7 @@ enum SeedResources {
             category: .rap,
             title: "NF – The Search",
             detail: "咬字清楚，适合练开口与情绪表达。",
-            urlString: "https://www.youtube.com/watch?v=wzz0zPvYVpM",
+            urlString: "https://www.youtube.com/watch?v=fnlJw9H0xAM",
             minutesHint: "10–15分"
         ),
         LearningResource(
@@ -43,7 +43,7 @@ enum SeedResources {
             category: .rap,
             title: "NF – Let You Down",
             detail: "稍慢；适合练连贯长句。",
-            urlString: "https://www.youtube.com/watch?v=fbadY5Nz2os",
+            urlString: "https://www.youtube.com/watch?v=fbHbTBP_u7U",
             minutesHint: "10分"
         ),
         LearningResource(
@@ -51,7 +51,7 @@ enum SeedResources {
             category: .rap,
             title: "Drake – God’s Plan",
             detail: "节奏稳；跟唱副歌练自然连读。",
-            urlString: "https://www.youtube.com/watch?v=xpVBvNTmqoE",
+            urlString: "https://www.youtube.com/watch?v=XUqRem0W8L8",
             minutesHint: "8–12分"
         ),
         LearningResource(
