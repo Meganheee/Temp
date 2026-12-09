@@ -4,14 +4,11 @@
 
 ## iPhone App（推荐）
 
-见目录 **[LeapPath-iOS](./LeapPath-iOS/)**。
-
-在家里的 Mac 上：
+见目录 **[LeapPath-iOS](./LeapPath-iOS/)**。已带 **`LeapPath.xcodeproj`**，Mac 上直接打开即可。
 
 ```bash
 cd LeapPath-iOS
-brew install xcodegen   # 若未安装
-./generate-xcodeproj.sh
+open LeapPath.xcodeproj
 ```
 
-用 Xcode 选 Team 签名后，装到你的 iPhone。详细说明见 `LeapPath-iOS/README.md`。
+Xcode 里选 Team 签名 → 连 iPhone → ▶ Run。逐步说明见 `LeapPath-iOS/INSTALL-MAC.md`。

@@ -44,5 +44,6 @@ next-env.d.ts
 # Xcode
 **/xcuserdata/
 **/*.xcuserdatad/
-LeapPath-iOS/LeapPath.xcodeproj/
-LeapPath-iOS/LeapPath.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+*.xcuserstate
+LeapPath-iOS/LeapPath.xcodeproj/project.xcworkspace/xcuserdata/
+LeapPath-iOS/LeapPath.xcodeproj/xcuserdata/
