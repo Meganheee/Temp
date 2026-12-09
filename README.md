@@ -1,12 +1,17 @@
-# 跃径（Leap Path）
+# Temp
 
-把五年金融罪案转行计划拆成无数小目标，并支持每日习惯打卡。
+本仓库包含转行打卡 **iOS App「跃径」**（阶段 0–2 计划）。
 
-## 本地开发
+## iPhone App（推荐）
+
+见目录 **[LeapPath-iOS](./LeapPath-iOS/)**。
+
+在家里的 Mac 上：
 
 ```bash
-env -u DATABASE_URL npm install
-env -u DATABASE_URL npm run dev
+cd LeapPath-iOS
+brew install xcodegen   # 若未安装
+./generate-xcodeproj.sh
 ```
 
-本地会使用 PGlite，并用模拟登录身份；发布为私密应用后才是真实 Cursor 登录。
+用 Xcode 选 Team 签名后，装到你的 iPhone。详细说明见 `LeapPath-iOS/README.md`。

@@ -40,3 +40,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .pglite/
+
+# Xcode
+**/xcuserdata/
+**/*.xcuserdatad/
+LeapPath-iOS/LeapPath.xcodeproj/
+LeapPath-iOS/LeapPath.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
