@@ -1,0 +1,332 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		A10000000000000000000015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000014 /* Assets.xcassets */; };
+		A10000000000000000000022 /* LeapPathApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000021 /* LeapPathApp.swift */; };
+		A10000000000000000000024 /* LearningResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000023 /* LearningResource.swift */; };
+		A10000000000000000000026 /* PlanModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000025 /* PlanModels.swift */; };
+		A10000000000000000000028 /* HKDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000027 /* HKDate.swift */; };
+		A1000000000000000000002A /* PlanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000029 /* PlanStore.swift */; };
+		A1000000000000000000002C /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002B /* SeedData.swift */; };
+		A1000000000000000000002E /* SeedResources.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002D /* SeedResources.swift */; };
+		A10000000000000000000030 /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002F /* GoalsView.swift */; };
+		A10000000000000000000032 /* PlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000031 /* PlanView.swift */; };
+		A10000000000000000000034 /* ReferenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000033 /* ReferenceView.swift */; };
+		A10000000000000000000036 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000035 /* RootTabView.swift */; };
+		A10000000000000000000038 /* Stage2View.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000037 /* Stage2View.swift */; };
+		A1000000000000000000003A /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000039 /* Theme.swift */; };
+		A1000000000000000000003C /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003B /* TodayView.swift */; };
+		A10000000000000000000006 /* LeapPath.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LeapPath.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000021 /* LeapPathApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeapPathApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000023 /* LearningResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningResource.swift; sourceTree = "<group>"; };
+		A10000000000000000000025 /* PlanModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanModels.swift; sourceTree = "<group>"; };
+		A10000000000000000000027 /* HKDate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HKDate.swift; sourceTree = "<group>"; };
+		A10000000000000000000029 /* PlanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanStore.swift; sourceTree = "<group>"; };
+		A1000000000000000000002B /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedData.swift; sourceTree = "<group>"; };
+		A1000000000000000000002D /* SeedResources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedResources.swift; sourceTree = "<group>"; };
+		A1000000000000000000002F /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		A10000000000000000000031 /* PlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanView.swift; sourceTree = "<group>"; };
+		A10000000000000000000033 /* ReferenceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceView.swift; sourceTree = "<group>"; };
+		A10000000000000000000035 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		A10000000000000000000037 /* Stage2View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stage2View.swift; sourceTree = "<group>"; };
+		A10000000000000000000039 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A1000000000000000000003B /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		A1000000000000000000000D = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000000F /* LeapPath */,
+				A1000000000000000000000E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000006 /* LeapPath.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000F /* LeapPath */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000021 /* LeapPathApp.swift */,
+				A10000000000000000000010 /* Models */,
+				A10000000000000000000011 /* Services */,
+				A10000000000000000000012 /* Views */,
+				A10000000000000000000013 /* Resources */,
+			);
+			path = LeapPath;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000010 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000023 /* LearningResource.swift */,
+				A10000000000000000000025 /* PlanModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000011 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000027 /* HKDate.swift */,
+				A10000000000000000000029 /* PlanStore.swift */,
+				A1000000000000000000002B /* SeedData.swift */,
+				A1000000000000000000002D /* SeedResources.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000012 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000002F /* GoalsView.swift */,
+				A10000000000000000000031 /* PlanView.swift */,
+				A10000000000000000000033 /* ReferenceView.swift */,
+				A10000000000000000000035 /* RootTabView.swift */,
+				A10000000000000000000037 /* Stage2View.swift */,
+				A10000000000000000000039 /* Theme.swift */,
+				A1000000000000000000003B /* TodayView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000013 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000014 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000002 /* LeapPath */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000008 /* Build configuration list for PBXNativeTarget "LeapPath" */;
+			buildPhases = (
+				A10000000000000000000003 /* Sources */,
+				A10000000000000000000005 /* Frameworks */,
+				A10000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeapPath;
+			productName = LeapPath;
+			productReference = A10000000000000000000006 /* LeapPath.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A10000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000007 /* Build configuration list for PBXProject "LeapPath" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = A1000000000000000000000D;
+			productRefGroup = A1000000000000000000000E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000002 /* LeapPath */,
+			);
+		};
+		A10000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000022 /* LeapPathApp.swift in Sources */,
+				A10000000000000000000024 /* LearningResource.swift in Sources */,
+				A10000000000000000000026 /* PlanModels.swift in Sources */,
+				A10000000000000000000028 /* HKDate.swift in Sources */,
+				A1000000000000000000002A /* PlanStore.swift in Sources */,
+				A1000000000000000000002C /* SeedData.swift in Sources */,
+				A1000000000000000000002E /* SeedResources.swift in Sources */,
+				A10000000000000000000030 /* GoalsView.swift in Sources */,
+				A10000000000000000000032 /* PlanView.swift in Sources */,
+				A10000000000000000000034 /* ReferenceView.swift in Sources */,
+				A10000000000000000000036 /* RootTabView.swift in Sources */,
+				A10000000000000000000038 /* Stage2View.swift in Sources */,
+				A1000000000000000000003A /* Theme.swift in Sources */,
+				A1000000000000000000003C /* TodayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000015 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "跃径";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leappath.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "跃径";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leappath.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1000000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000007 /* Build configuration list for PBXProject "LeapPath" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000009 /* Debug */,
+				A1000000000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000008 /* Build configuration list for PBXNativeTarget "LeapPath" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000000B /* Debug */,
+				A1000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = A10000000000000000000001 /* Project object */;
+}
